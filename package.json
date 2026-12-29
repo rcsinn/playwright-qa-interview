@@ -1,13 +1,15 @@
+
 {
   "name": "playwright-qa-interview",
   "version": "1.0.0",
   "private": true,
-  "description": "Playwright QA Automation Engineer Interview Workspace",
+  "description": "QA Automation Engineer Interview Workspace",
   "scripts": {
     "test": "playwright test",
     "test:headed": "playwright test --headed",
     "test:debug": "playwright test --debug",
-    "test:report": "playwright show-report"
+    "test:report": "playwright show-report",
+    "test:smoke": "playwright test tests/smoke.spec.ts"
   },
   "devDependencies": {
     "@playwright/test": "1.66.1"
