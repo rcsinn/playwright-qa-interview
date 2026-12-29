@@ -1,0 +1,14 @@
+
+{
+  "name": "Playwright QA Interview",
+  "image": "mcr.microsoft.com/playwright:v1.66.1-noble",
+  "postCreateCommand": "npm install",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-playwright.playwright",
+        "dbaeumer.vscode-eslint"
+      ]
+    }
+  }
+}
